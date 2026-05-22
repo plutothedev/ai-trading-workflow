@@ -78,7 +78,7 @@ Daily classical pivots (PP / R1 / S1 / R2 / S2). Long bounce off S1, short rejec
 ## Stay in the loop
 
 - 🎥 [YouTube → @buildingpluto](https://www.youtube.com/@buildingpluto)
-- 💬 [Discord community](https://discord.gg/your-invite) *(replace with your real invite)*
+- 💬 [Discord community](https://discord.gg/gfF5v7KXzF)
 - 🐦 [Twitter / X](https://twitter.com/buildingpluto) *(replace if different)*
 
 ---
